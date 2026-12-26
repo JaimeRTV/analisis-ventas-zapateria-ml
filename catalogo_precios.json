@@ -1,0 +1,161 @@
+{
+ "negocio": "Zapatería (2 sucursales)",
+ "actualizado": "2026-11-18",
+ "productos": [
+  {
+   "producto": "Tenis",
+   "marca": "Genérica",
+   "categoria": "Calzado",
+   "precios_por_numeracion": {
+    "chica": [
+     200,
+     220,
+     250,
+     280
+    ],
+    "grande": [
+     250,
+     280,
+     390
+    ]
+   }
+  },
+  {
+   "producto": "Zapato escolar",
+   "marca": "Genérica",
+   "categoria": "Calzado",
+   "precios_por_publico": {
+    "Caballero": [
+     280
+    ],
+    "Dama": [
+     240
+    ]
+   }
+  },
+  {
+   "producto": "Oferta calzado",
+   "marca": "Genérica",
+   "categoria": "Calzado",
+   "precios": [
+    180,
+    200
+   ],
+   "nota": "Ofertas de zapato y tenis de varias medidas (el dueño dijo '180 y 20': se asume 180 y 200)"
+  },
+  {
+   "producto": "Bota de trabajo",
+   "marca": "Genérica",
+   "categoria": "Calzado",
+   "rango_precio": [
+    280,
+    380
+   ]
+  },
+  {
+   "producto": "Bota",
+   "marca": "Procliff",
+   "categoria": "Calzado de marca",
+   "precios": [
+    420,
+    580,
+    680
+   ],
+   "numeracion": "2-5 y 5-8"
+  },
+  {
+   "producto": "Bota",
+   "marca": "RAM",
+   "categoria": "Calzado de marca",
+   "precios": [
+    780
+   ]
+  },
+  {
+   "producto": "Tenis",
+   "marca": "Skechers",
+   "categoria": "Calzado de marca",
+   "precios": [
+    850
+   ]
+  },
+  {
+   "producto": "Tenis de fútbol",
+   "marca": "Pirma",
+   "categoria": "Calzado de marca",
+   "precios": [
+    750
+   ]
+  },
+  {
+   "producto": "Bota",
+   "marca": "Pirma",
+   "categoria": "Calzado de marca",
+   "precios": [
+    500
+   ]
+  },
+  {
+   "producto": "Tenis",
+   "marca": "Lamborghini",
+   "categoria": "Calzado de marca",
+   "precios": [
+    500
+   ]
+  },
+  {
+   "producto": "Tenis de fútbol",
+   "marca": "Furia",
+   "categoria": "Calzado de marca",
+   "precios": [
+    500
+   ]
+  },
+  {
+   "producto": "Tenis",
+   "marca": "Andrea",
+   "categoria": "Calzado de marca",
+   "precios": [
+    450
+   ]
+  },
+  {
+   "producto": "Tenis",
+   "marca": "Charly",
+   "categoria": "Calzado de marca",
+   "precios": [
+    350,
+    550,
+    650,
+    700
+   ],
+   "nota": "350 chicos, 550 grandes; algunos modelos 650 y 700"
+  },
+  {
+   "producto": "Agujetas",
+   "marca": "Genérica",
+   "categoria": "Accesorio",
+   "precios": [
+    10,
+    15
+   ]
+  },
+  {
+   "producto": "Plantillas",
+   "marca": "Genérica",
+   "categoria": "Accesorio",
+   "precios_por_numeracion": {
+    "chica": [
+     10,
+     25
+    ],
+    "grande": [
+     15,
+     20,
+     25,
+     30
+    ]
+   }
+  }
+ ]
+}
